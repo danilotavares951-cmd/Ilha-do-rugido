@@ -1,0 +1,18 @@
+ILHA DO RUGIDO: COMO INSTALAR
+
+NO COMPUTADOR, SEM INSTALAR
+Extraia o zip e abra index.html no navegador. Funciona sem internet.
+
+COMO APP (iPhone, Android e computador)
+O app precisa estar em um endereço https. Um jeito gratuito:
+1. Extraia o zip.
+2. Publique a pasta "ilha-do-rugido" em uma hospedagem de sites estáticos,
+   como GitHub Pages, Netlify ou Cloudflare Pages.
+3. Abra o endereço no aparelho:
+   - iPhone/iPad: no Safari, Compartilhar > Adicionar à Tela de Início.
+   - Android: no Chrome, menu > Instalar app (ou Adicionar à tela inicial).
+   - Computador: no Chrome ou Edge, ícone de instalar na barra de endereço.
+Depois da primeira abertura, o jogo roda em tela própria e sem internet.
+
+O endereço publicado fica aberto a quem tiver o link.
+As partidas salvas ficam só no aparelho em que você joga.
